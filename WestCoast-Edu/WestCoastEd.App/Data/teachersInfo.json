@@ -1,0 +1,54 @@
+[
+    {
+        "KnowledgeArea": "Programmering",
+        "CoursesManager": [],
+        "FirstName": "Anna",
+        "LastName": "Andersson",
+        "Phone": "070-1234567",
+        "Ssn": "19800101-1234",
+        "PostAddress": {
+            "Address": "Storgatan 1",
+            "PostCode": "123 45",
+            "City": "Stockholm"
+        }
+    },
+    {
+        "KnowledgeArea": "Databasdesign",
+        "CoursesManager": [],
+        "FirstName": "Bj\u00F6rn",
+        "LastName": "Berg",
+        "Phone": "070-2345678",
+        "Ssn": "19750505-5678",
+        "PostAddress": {
+            "Address": "Lillgatan 2",
+            "PostCode": "543 21",
+            "City": "G\u00F6teborg"
+        }
+    },
+    {
+        "KnowledgeArea": "Webbutveckling",
+        "CoursesManager": [],
+        "FirstName": "Cecilia",
+        "LastName": "Carlsson",
+        "Phone": "070-3456789",
+        "Ssn": "19881010-9012",
+        "PostAddress": {
+            "Address": "Mellangatan 3",
+            "PostCode": "987 65",
+            "City": "Malm\u00F6"
+        }
+    },
+    {
+        "KnowledgeArea": "Databas",
+        "CoursesManager": [],
+        "FirstName": "Monika",
+        "LastName": "Johansson",
+        "Phone": "076-9876543",
+        "Ssn": "1994-02-10",
+        "PostAddress": {
+            "Address": "Hallundagatan 1",
+            "PostCode": "324 21",
+            "City": "Hallunda"
+        }
+    }
+]

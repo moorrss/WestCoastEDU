@@ -1,0 +1,44 @@
+[
+    {
+        "FirstName": "David",
+        "LastName": "Davidsson",
+        "Phone": "",
+        "Ssn": "073-1111111",
+        "PostAddress": null
+    },
+    {
+        "FirstName": "Eva",
+        "LastName": "Eriksson",
+        "Phone": "",
+        "Ssn": "073-2222222",
+        "PostAddress": null
+    },
+    {
+        "FirstName": "Filip",
+        "LastName": "Fredriksson",
+        "Phone": "",
+        "Ssn": "073-3333333",
+        "PostAddress": null
+    },
+    {
+        "FirstName": "Greta",
+        "LastName": "Gustavsson",
+        "Phone": "",
+        "Ssn": "073-4444444",
+        "PostAddress": null
+    },
+    {
+        "FirstName": "Hanna",
+        "LastName": "Henriksson",
+        "Phone": "",
+        "Ssn": "073-5555555",
+        "PostAddress": null
+    },
+    {
+        "FirstName": "Isak",
+        "LastName": "Isaksson",
+        "Phone": "",
+        "Ssn": "073-6666666",
+        "PostAddress": null
+    }
+]

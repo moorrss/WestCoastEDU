@@ -1,0 +1,28 @@
+[
+    {
+        "IsSuperAdmin": true,
+        "FirstName": "Erik",
+        "LastName": "Andersson",
+        "Ssn": "19800101-1234",
+        "Phone": "070-1234567",
+        "Email": "erik.andersson@westcoasted.se",
+        "PostAddress": {
+            "StreetAddress": "Storgatan 1",
+            "PostalCode": "123 45",
+            "City": "Stockholm"
+        }
+    },
+    {
+        "IsSuperAdmin": false,
+        "FirstName": "Anna",
+        "LastName": "Johansson",
+        "Ssn": "19920510-5678",
+        "Phone": "072-7654321",
+        "Email": "anna.johansson@westcoasted.se",
+        "PostAddress": {
+            "StreetAddress": "Lillgatan 2",
+            "PostalCode": "543 21",
+            "City": "Göteborg"
+        }
+    }
+]

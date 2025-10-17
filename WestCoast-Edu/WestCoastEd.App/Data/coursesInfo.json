@@ -1,0 +1,38 @@
+[
+    {
+        "courseNumber": "PROG101",
+        "titel": "Grundläggande Programmering",
+        "startDate": "2025-09-01T00:00:00",
+        "endDate": "2025-10-31T00:00:00",
+        "students": [],
+        "responsibleTeacher": null,
+        "classroomLocation": "Sal 101"
+    },
+    {
+        "courseNumber": "DATA202",
+        "titel": "Databasdesign och SQL",
+        "startDate": "2025-11-01T00:00:00",
+        "endDate": "2025-12-20T00:00:00",
+        "students": [],
+        "responsibleTeacher": null,
+        "classroomLocation": "Sal 202"
+    },
+    {
+        "courseNumber": "WEBB303",
+        "titel": "Webbutveckling med React",
+        "startDate": "2026-01-15T00:00:00",
+        "endDate": "2026-03-15T00:00:00",
+        "students": [],
+        "responsibleTeacher": null,
+        "onlinePlatform": "Zoom"
+    },
+    {
+        "courseNumber": "UX404",
+        "titel": "UX-design för nybörjare",
+        "startDate": "2026-03-20T00:00:00",
+        "endDate": "2026-05-20T00:00:00",
+        "students": [],
+        "responsibleTeacher": null,
+        "onlinePlatform": "Microsoft Teams"
+    }
+]

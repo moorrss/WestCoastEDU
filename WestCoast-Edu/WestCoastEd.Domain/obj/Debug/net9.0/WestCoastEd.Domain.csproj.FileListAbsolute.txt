@@ -1,0 +1,12 @@
+C:\Users\myols\Desktop\Applicationer\WestCoast-Edu\WestCoastEd.Domain\bin\Debug\net9.0\WestCoastEd.Domain.deps.json
+C:\Users\myols\Desktop\Applicationer\WestCoast-Edu\WestCoastEd.Domain\bin\Debug\net9.0\WestCoastEd.Domain.dll
+C:\Users\myols\Desktop\Applicationer\WestCoast-Edu\WestCoastEd.Domain\bin\Debug\net9.0\WestCoastEd.Domain.pdb
+C:\Users\myols\Desktop\Applicationer\WestCoast-Edu\WestCoastEd.Domain\obj\Debug\net9.0\WestCoastEd.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\myols\Desktop\Applicationer\WestCoast-Edu\WestCoastEd.Domain\obj\Debug\net9.0\WestCoastEd.Domain.AssemblyInfoInputs.cache
+C:\Users\myols\Desktop\Applicationer\WestCoast-Edu\WestCoastEd.Domain\obj\Debug\net9.0\WestCoastEd.Domain.AssemblyInfo.cs
+C:\Users\myols\Desktop\Applicationer\WestCoast-Edu\WestCoastEd.Domain\obj\Debug\net9.0\WestCoastEd.Domain.csproj.CoreCompileInputs.cache
+C:\Users\myols\Desktop\Applicationer\WestCoast-Edu\WestCoastEd.Domain\obj\Debug\net9.0\WestCoastEd.Domain.dll
+C:\Users\myols\Desktop\Applicationer\WestCoast-Edu\WestCoastEd.Domain\obj\Debug\net9.0\refint\WestCoastEd.Domain.dll
+C:\Users\myols\Desktop\Applicationer\WestCoast-Edu\WestCoastEd.Domain\obj\Debug\net9.0\WestCoastEd.Domain.pdb
+C:\Users\myols\Desktop\Applicationer\WestCoast-Edu\WestCoastEd.Domain\obj\Debug\net9.0\ref\WestCoastEd.Domain.dll
+C:\Users\myols\Desktop\Applicationer\WestCoast-Edu\WestCoastEd.Domain\obj\Debug\net9.0\WestCoastEd.Domain.sourcelink.json

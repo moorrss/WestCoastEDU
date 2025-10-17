@@ -1,0 +1,28 @@
+[
+    {
+        "EmploymentDate": "2022-08-15T00:00:00",
+        "CoursesManager": [],
+        "FirstName": "Maria",
+        "LastName": "Karlsson",
+        "Ssn": "19750320-8765",
+        "Phone": "073-1122334",
+        "PostAddress": {
+            "StreetAddress": "Skolvägen 10",
+            "PostalCode": "111 22",
+            "City": "Stockholm"
+        }
+    },
+    {
+        "EmploymentDate": "2023-01-10T00:00:00",
+        "CoursesManager": [],
+        "FirstName": "Lars",
+        "LastName": "Nilsson",
+        "Ssn": "19881105-4321",
+        "Phone": "076-5566778",
+        "PostAddress": {
+            "StreetAddress": "Universitetsgatan 5",
+            "PostalCode": "333 44",
+            "City": "Malmö"
+        }
+    }
+]
